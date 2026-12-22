@@ -34,7 +34,7 @@ public sealed class AntiSlowConfig : BasePluginConfig
 public sealed class AntiSlowPlugin : BasePlugin, IPluginConfig<AntiSlowConfig>
 {
     public override string ModuleName => "AntiSlowPlugin";
-    public override string ModuleVersion => "2.3.0";
+    public override string ModuleVersion => typeof(AntiSlowPlugin).Assembly.GetName().Version?.ToString(3) ?? "unknown";
     public override string ModuleAuthor => "NeuTroNBZh";
     public override string ModuleDescription => "Blocks slow-walk (Shift) for targeted players.";
 
